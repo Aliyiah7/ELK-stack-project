@@ -59,7 +59,7 @@ A summary of the access policies in place can be found in the table below.
 | Jump Box | Yes  SSH Port 22    | My IP                |
 |  Web 1   | No                  | 10.0.0.4             |
 |  Web 2   | No                  | 10.0.0.4             |
-|ELK Server| No  Kibana 5601     | 10.0.0.4             |
+|ELK Server| No  Kibana 5601     | 10.1.0.4             |
 
 ### Elk Configuration
 
